@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress - Food Delivery Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            <h2>🍔 FoodExpress</h2>
+        </div>
+
+        <nav>
+
+            <a href="#home">Home</a>
+            <a href="#restaurants">Restaurants</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart">Cart</a>
+            <a href="#login">Login</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Home -->
+
+    <section id="home" class="hero">
+
+        <h1>Welcome to FoodExpress</h1>
+
+        <p>
+            Delicious food delivered to your doorstep.
+        </p>
+
+        <button onclick="showMessage()">
+            Order Now
+        </button>
+
+    </section>
+
+
+    <!-- Restaurants -->
+
+    <section id="restaurants">
+
+        <h2>Popular Restaurants</h2>
+
+        <div class="container">
+
+            <div class="card">
+
+                <h3>Pizza House</h3>
+
+                <p>Italian Special</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Burger Point</h3>
+
+                <p>Fast Food</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Spice Kitchen</h3>
+
+                <p>South Indian</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Menu -->
+
+    <section id="menu">
+
+        <h2>Food Menu</h2>
+
+        <div class="container">
+
+            <div class="card">
+
+                <h3>Veg Pizza</h3>
+
+                <p>₹250</p>
+
+                <button onclick="addToCart('Veg Pizza',250)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Cheese Burger</h3>
+
+                <p>₹180</p>
+
+                <button onclick="addToCart('Cheese Burger',180)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Fried Rice</h3>
+
+                <p>₹220</p>
+
+                <button onclick="addToCart('Fried Rice',220)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Chicken Biryani</h3>
+
+                <p>₹320</p>
+
+                <button onclick="addToCart('Chicken Biryani',320)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Cart -->
+
+    <section id="cart">
+
+        <h2>Your Cart</h2>
+
+        <ul id="cartItems">
+
+        </ul>
+
+        <h3>
+            Total : ₹ <span id="total">0</span>
+        </h3>
+
+        <button onclick="checkout()">
+            Checkout
+        </button>
+
+    </section>
+
+
+    <!-- Login -->
+
+    <section id="login">
+
+        <h2>Customer Login</h2>
+
+        <div class="login-box">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Username">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password">
+
+            <button onclick="login()">
+                Login
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 FoodExpress | Full Stack Internship Project
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
